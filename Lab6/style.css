@@ -1,0 +1,233 @@
+/* Base Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: #2c3e50;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+}
+
+/* Main Container */
+.quiz-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 650px;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+}
+
+/* Header */
+header {
+    background-color: #1a252f;
+    color: #ffffff;
+    text-align: center;
+    padding: 1.75rem 1.5rem;
+    border-bottom: 4px solid #3498db;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    margin-bottom: 0.4rem;
+}
+
+header p {
+    font-size: 0.95rem;
+    color: #cbd5e1;
+}
+
+/* Main Content */
+main {
+    padding: 1.75rem;
+}
+
+.quiz-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.25rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #475569;
+}
+
+.timer-badge {
+    background-color: #e0f2fe;
+    color: #0369a1;
+    padding: 0.4rem 0.85rem;
+    border-radius: 20px;
+    font-weight: 700;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.timer-badge.warning {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+#question-text {
+    font-size: 1.25rem;
+    margin-bottom: 1.25rem;
+    line-height: 1.5;
+    color: #1e293b;
+}
+
+/* Answer Options */
+.options-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.option-btn {
+    width: 100%;
+    text-align: left;
+    padding: 0.9rem 1.1rem;
+    font-size: 1rem;
+    background-color: #f8fafc;
+    color: #334155;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.option-btn:hover:not(:disabled) {
+    background-color: #eff6ff;
+    border-color: #3b82f6;
+}
+
+.option-btn.selected {
+    background-color: #dbeafe;
+    border-color: #2563eb;
+    color: #1e3a8a;
+    font-weight: 600;
+}
+
+.option-btn.correct {
+    background-color: #dcfce7;
+    border-color: #16a34a;
+    color: #14532d;
+    font-weight: 600;
+}
+
+.option-btn.incorrect {
+    background-color: #fee2e2;
+    border-color: #dc2626;
+    color: #7f1d1d;
+    font-weight: 600;
+}
+
+.option-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.9;
+}
+
+/* Control Buttons */
+.controls {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.75rem;
+}
+
+.btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn:active:not(:disabled) {
+    transform: scale(0.98);
+}
+
+.primary-btn {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+.primary-btn:hover:not(:disabled) {
+    background-color: #1d4ed8;
+}
+
+.primary-btn:disabled {
+    background-color: #94a3b8;
+    cursor: not-allowed;
+}
+
+.secondary-btn {
+    background-color: #0f766e;
+    color: #ffffff;
+}
+
+.secondary-btn:hover {
+    background-color: #115e59;
+}
+
+/* Feedback Section */
+.feedback {
+    margin-top: 1.25rem;
+    padding: 0.9rem 1.1rem;
+    border-radius: 8px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.feedback.correct {
+    background-color: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+}
+
+.feedback.incorrect {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+}
+
+/* Footer */
+footer {
+    background-color: #f1f5f9;
+    color: #334155;
+    text-align: center;
+    padding: 1.1rem 1.5rem;
+    border-top: 1px solid #e2e8f0;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 500px) {
+    main {
+        padding: 1.25rem;
+    }
+
+    header h1 {
+        font-size: 1.45rem;
+    }
+
+    .controls {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}

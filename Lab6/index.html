@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <header>
+            <h1>Web Development Quiz</h1>
+            <p>Test your HTML, CSS, and JavaScript knowledge before the timer runs out!</p>
+        </header>
+
+        <main>
+            <!-- Question, Options, and Timer Section -->
+            <section id="quiz-section">
+                <div class="quiz-meta">
+                    <span id="question-progress">Question 1 of 5</span>
+                    <div class="timer-badge">
+                        Time Left: <span id="timer">15</span>s
+                    </div>
+                </div>
+
+                <h2 id="question-text">Loading question...</h2>
+
+                <div id="options-container" class="options-grid">
+                    <!-- Options are dynamically injected here -->
+                </div>
+
+                <div class="controls">
+                    <button id="submit-btn" class="btn primary-btn" disabled>Submit Answer</button>
+                    <button id="next-btn" class="btn secondary-btn hidden">Next Question</button>
+                    <button id="restart-btn" class="btn primary-btn hidden">Restart Quiz</button>
+                </div>
+            </section>
+
+            <!-- Feedback Section -->
+            <section id="feedback-section" class="feedback hidden" aria-live="polite">
+                <p id="feedback-text"></p>
+            </section>
+        </main>
+
+        <!-- Footer displaying final score -->
+        <footer id="score-footer">
+            <p id="score-display">Complete the quiz to see your final score.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
