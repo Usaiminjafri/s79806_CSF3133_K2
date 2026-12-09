@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 7 - Personal Portfolio</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for Social Media Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- 6. Progress Bar (Scroll/Page Load Indicator) -->
+    <div class="progress-container">
+        <div class="progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- 3. Side Navigation -->
+    <nav class="sidenav" id="mySidenav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">Profile</a>
+        <a href="#gallery" class="nav-link">Showcase</a>
+        <a href="#contact" class="nav-link">Contact</a>
+
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <main class="main-content">
+
+        <!-- 1. Transparent Image Text (Hero Section) -->
+        <section id="home" class="hero-section">
+            <div class="hero-overlay">
+                <h1>Crafting Modern Web Experiences</h1>
+                <p>Front-End Development &bull; Responsive Design &bull; Interactive UI</p>
+            </div>
+        </section>
+
+        <!-- 5. Profile Card & Skill Progress Bars -->
+        <section id="about" class="section-container">
+            <h2 class="section-title">Developer Profile</h2>
+            <div class="about-grid">
+                <!-- Profile Card -->
+                <div class="profile-card">
+                    <img src="profile.jpg" alt="Profile Avatar" class="profile-img">
+                    <h3>Muhammad Usaimin Bin Jafri</h3>
+                    <p class="role-title">FullStack Developer</p>
+                    <p class="bio">Passionate about building clean, accessible, and interactive web applications using modern HTML, CSS, and JavaScript.</p>
+                <div class="social-icons">
+                    <a href="https://github.com/Usaiminjafri" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.instagram.com/us.jfri._/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+                </div>
+
+                <!-- Skill Level Progress Bars -->
+                <div class="skills-card">
+                    <h3>Technical Proficiency</h3>
+                    <div class="skill-item">
+                        <span>HTML5 & Semantic Structure (95%)</span>
+                        <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 95%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span>CSS3 & Responsive Layouts (90%)</span>
+                        <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span>JavaScript & DOM Manipulation (85%)</span>
+                        <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Automatic Slideshow -->
+        <section id="gallery" class="section-container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="slideshow-container">
+                <div class="mySlides fade">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80" alt="Project 1">
+                    <div class="slide-caption">Project 01: Responsive Analytics Dashboard</div>
+                </div>
+                <div class="mySlides fade">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1000&q=80" alt="Project 2">
+                    <div class="slide-caption">Project 02: E-Commerce Storefront UI</div>
+                </div>
+                <div class="mySlides fade">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1000&q=80" alt="Project 3">
+                    <div class="slide-caption">Project 03: Interactive Task Manager</div>
+                </div>
+            </div>
+            <!-- Slideshow Dots -->
+            <div class="dots-container">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </section>
+
+        <!-- 7. Collapsible Section -->
+        <section id="faq" class="section-container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="accordion-wrapper">
+                <button class="collapsible">What technologies were used to build this homepage?</button>
+                <div class="collapsible-content">
+                    <p>This webpage is built using semantic HTML5, an external CSS3 stylesheet with Flexbox/Grid, and vanilla JavaScript for DOM interactivity.</p>
+                </div>
+
+                <button class="collapsible">Is this layout fully responsive on mobile devices?</button>
+                <div class="collapsible-content">
+                    <p>Yes. Media queries adapt the side navigation bar into a compact top menu and stack grid elements cleanly on smaller viewports.</p>
+                </div>
+
+                <button class="collapsible">Are you available for freelance or collaborative projects?</button>
+                <div class="collapsible-content">
+                    <p>Yes! Sign up or log in using the portal below to view full project repositories and schedule a consultation.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Form on Image -->
+        <section id="contact" class="form-bg-section">
+            <form class="overlay-form" id="authForm">
+                <h2>Member Sign-In</h2>
+                <p>Access project source code and updates</p>
+                
+                <label for="email"><b>Email</b></label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="psw"><b>Password</b></label>
+                <input type="password" id="psw" placeholder="Enter your password" required>
+
+                <button type="submit" class="btn-submit">Login</button>
+                <p id="formMessage" class="form-feedback"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
