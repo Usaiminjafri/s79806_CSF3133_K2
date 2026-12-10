@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+    <!-- Fixed Left Side Navigation -->
+    <nav class="sidenav">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Main Page Container -->
+    <main class="main-container">
+        <!-- Hero Banner with Semi-Transparent Overlay Text -->
+        <header class="hero-banner">
+            <img src="fit_banner.jpg" alt="Students exercising at KampusFit">
+            <div class="hero-overlay">
+                <h1>KampusFit Club</h1>
+                <p>Stronger Campus, Healthier You</p>
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section id="about" class="content-section">
+            <h2>About KampusFit</h2>
+            <p>KampusFit is the official student fitness and wellness community dedicated to helping university students stay active through weekly group workouts, badminton sessions, strength conditioning, and fun campus runs.</p>
+        </section>
+
+        <!-- Coach Profile Card Section -->
+        <section id="coach" class="content-section">
+            <h2>Meet the Coach</h2>
+            <div class="profile-card">
+                <img src="coach.jpg" alt="Coach Amirul Hakim" class="coach-img">
+                <h3>Coach Amirul Hakim</h3>
+                <p class="coach-title">Head Strength &amp; Conditioning Trainer</p>
+                <p class="coach-desc">Certified sports science graduate with 6 years of experience coaching student athletes and beginner fitness enthusiasts.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank">Instagram</a>
+                    <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                    <a href="https://youtube.com" target="_blank">YouTube</a>
+                </div>
+                <button type="button" class="contact-btn" id="contactBtn">Contact</button>
+            </div>
+        </section>
+
+        <!-- Join Section: Form on Image with Live Completion Progress Bar -->
+        <section id="join" class="join-section">
+            <div class="form-wrapper">
+                <h2>Join KampusFit Today</h2>
+
+                <!-- Form Completion Progress Bar -->
+                <div class="progress-container">
+                    <div class="progress-bar" id="formProgressBar">0%</div>
+                </div>
+                <p id="readyMessage" class="ready-msg"></p>
+
+                <!-- Membership Sign-Up Form -->
+                <form id="membershipForm">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" name="fullName" class="track-field" placeholder="Enter your full name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" class="track-field" placeholder="Enter your student email" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" class="track-field" placeholder="e.g. 012-3456789" required>
+
+                    <label for="activity">Preferred Activity</label>
+                    <select id="activity" name="activity" class="track-field" required>
+                        <option value="">-- Select an Activity --</option>
+                        <option value="badminton">Badminton</option>
+                        <option value="cardio">Cardio &amp; HIIT</option>
+                        <option value="strength">Strength Training</option>
+                        <option value="running">Campus Running Club</option>
+                    </select>
+
+                    <button type="submit" class="submit-btn">Sign Up Now</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Link to external JavaScript file -->
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>
