@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D7EFF4" />
+      <stop offset="100%" stop-color="#EAF7FA" />
+    </linearGradient>
+    <linearGradient id="sea" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B3C49" />
+      <stop offset="100%" stop-color="#0E7490" />
+    </linearGradient>
+  </defs>
+  <!-- Sky backdrop -->
+  <rect width="640" height="400" rx="16" fill="url(#sky)" />
+  <!-- Morning sun over the South China Sea -->
+  <circle cx="485" cy="145" r="54" fill="#F2B544" />
+  <circle cx="485" cy="145" r="68" fill="#F2B544" opacity="0.22" />
+  <!-- Distant headland silhouette -->
+  <path d="M0 325 L145 215 L255 290 L330 250 L440 325 Z" fill="#0B3C49" />
+  <path d="M210 325 L325 245 L455 325 Z" fill="#134E5E" opacity="0.85" />
+  <!-- Calm sea band -->
+  <rect x="0" y="315" width="640" height="48" fill="url(#sea)" />
+  <!-- Subtle wave highlights -->
+  <path d="M40 335 Q120 327 200 335 T360 335 T520 335" fill="none" stroke="#8BD3E3" stroke-width="3" stroke-linecap="round" opacity="0.55" />
+  <path d="M110 350 Q190 343 270 350 T430 350 T590 350" fill="none" stroke="#8BD3E3" stroke-width="2.5" stroke-linecap="round" opacity="0.4" />
+  <!-- Warm Batu Buruk shoreline -->
+  <path d="M0 362 Q320 348 640 364 L640 400 L0 400 Z" fill="#FDF6E7" />
+</svg>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | FutureTech Solutions</title>
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- ========================================================================
+       NAVIGATION BAR
+       ======================================================================== -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="url(#ft_grad)"/>
+          <path d="M12 13H28M12 20H23M12 27H18" stroke="white" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="27" cy="26" r="3.5" fill="#0f172a" stroke="white" stroke-width="2"/>
+          <defs>
+            <linearGradient id="ft_grad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#06B6D4"/>
+              <stop offset="1" stop-color="#3B82F6"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span>FutureTech <span class="text-info">Solutions</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+              aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="services.html">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
+          </li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="btn btn-ft-primary btn-sm px-3 py-2" href="contact.html">
+              Book Consultation
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========================================================================
+       CONTACT PAGE (Direct Channels & Interactive Inquiry Form)
+       ======================================================================== -->
+  <main class="page-content flex-grow-1 py-5">
+    <div class="container py-3">
+      <div class="mb-5">
+        <span class="text-uppercase text-info fw-bold small">Get In Touch</span>
+        <h1 class="display-6 fw-bold mt-1 mb-2">Schedule a Consultation</h1>
+        <p class="text-muted mb-0" style="max-width: 640px;">
+          Tell us about your infrastructure goals, security roadmap, or AI automation initiative. A Principal Solutions Architect will respond within one business day.
+        </p>
+      </div>
+
+      <div class="row g-4 g-lg-5 align-items-start">
+        <!-- Contact Details & Engagement Process -->
+        <div class="col-lg-5">
+          <div class="bg-white p-4 rounded-4 border shadow-sm mb-4">
+            <h5 class="fw-bold mb-4">Direct Channels</h5>
+
+            <div class="d-flex align-items-start gap-3 mb-4">
+              <div class="icon-box flex-shrink-0"><i class="bi bi-geo-alt"></i></div>
+              <div>
+                <h6 class="fw-bold mb-1">Global Headquarters</h6>
+                <p class="text-muted small mb-0">Level 18, Horizon Tech Tower, 50470 Kuala Lumpur, Malaysia</p>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-start gap-3 mb-4">
+              <div class="icon-box flex-shrink-0"><i class="bi bi-envelope"></i></div>
+              <div>
+                <h6 class="fw-bold mb-1">Enterprise Advisory</h6>
+                <a href="mailto:advisory@futuretech-solutions.io" class="text-decoration-none text-muted small">
+                  advisory@futuretech-solutions.io
+                </a>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-start gap-3 mb-4">
+              <div class="icon-box flex-shrink-0"><i class="bi bi-telephone"></i></div>
+              <div>
+                <h6 class="fw-bold mb-1">Direct Line</h6>
+                <a href="tel:+60327894100" class="text-decoration-none text-muted small">
+                  +60 3-2789 4100
+                </a>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-start gap-3">
+              <div class="icon-box flex-shrink-0"><i class="bi bi-clock"></i></div>
+              <div>
+                <h6 class="fw-bold mb-1">Consulting Hours</h6>
+                <p class="text-muted small mb-0">Mon – Fri: 9:00 AM – 6:00 PM (MYT)<br />24/7 Emergency SOC &amp; SRE Coverage</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-sla-card p-4 rounded-4 text-white">
+            <h6 class="fw-bold text-info mb-3"><i class="bi bi-lightning-charge me-1"></i> What Happens Next</h6>
+            <ul class="list-unstyled small mb-0 d-grid gap-2 text-light opacity-75">
+              <li><i class="bi bi-check2-circle text-info me-2"></i>30-minute architecture &amp; discovery call</li>
+              <li><i class="bi bi-check2-circle text-info me-2"></i>Tailored scope &amp; cost blueprint within 48 hours</li>
+              <li><i class="bi bi-check2-circle text-info me-2"></i>Mutual NDA provided prior to code or cloud audit</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Consultation Inquiry Form -->
+        <div class="col-lg-7">
+          <div class="bg-white p-4 p-md-5 rounded-4 border shadow-sm">
+            <h4 class="fw-bold mb-1">Project &amp; Advisory Inquiry</h4>
+            <p class="text-muted small mb-4">All fields marked with * are required.</p>
+
+            <!-- Live Submission Confirmation Alert -->
+            <div id="formSuccessAlert" class="alert alert-success d-none d-flex align-items-start gap-2 mb-4" role="alert">
+              <i class="bi bi-check-circle-fill fs-5 flex-shrink-0"></i>
+              <div class="flex-grow-1">
+                <strong class="d-block">Inquiry Submitted Successfully</strong>
+                <span id="successMessageText"></span>
+              </div>
+              <button type="button" class="btn-close" id="closeSuccessAlert" aria-label="Close"></button>
+            </div>
+
+            <form id="inquiryForm" class="needs-validation" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="fullName" class="form-label fw-medium">Full Name *</label>
+                  <input type="text" class="form-control" id="fullName" placeholder="e.g., Amina Rahman" required />
+                  <div class="invalid-feedback">Please enter your full name.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="workEmail" class="form-label fw-medium">Work Email *</label>
+                  <input type="email" class="form-control" id="workEmail" placeholder="name@company.com" required />
+                  <div class="invalid-feedback">Please provide a valid work email address.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="companyName" class="form-label fw-medium">Company / Organization *</label>
+                  <input type="text" class="form-control" id="companyName" placeholder="e.g., Apex FinTech Sdn Bhd" required />
+                  <div class="invalid-feedback">Please enter your organization name.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="phoneNumber" class="form-label fw-medium">Phone Number</label>
+                  <input type="tel" class="form-control" id="phoneNumber" placeholder="+60 12-345 6789" />
+                </div>
+
+                <div class="col-md-7">
+                  <label for="serviceInterest" class="form-label fw-medium">Service of Interest *</label>
+                  <select class="form-select" id="serviceInterest" required>
+                    <option value="" selected disabled>Select a consulting service...</option>
+                    <option value="Cloud Migration & FinOps">Cloud Migration &amp; FinOps</option>
+                    <option value="Cybersecurity & Compliance">Cybersecurity &amp; Compliance</option>
+                    <option value="Enterprise AI & Automation">Enterprise AI &amp; Automation</option>
+                    <option value="DevOps & CI/CD Engineering">DevOps &amp; CI/CD Engineering</option>
+                    <option value="Modern Data Warehousing">Modern Data Warehousing</option>
+                    <option value="Fractional CTO Advisory">Fractional CTO Advisory</option>
+                    <option value="General Strategy Consultation">General Strategy Consultation</option>
+                  </select>
+                  <div class="invalid-feedback">Please select a service of interest.</div>
+                </div>
+
+                <div class="col-md-5">
+                  <label for="projectTimeline" class="form-label fw-medium">Target Timeline</label>
+                  <select class="form-select" id="projectTimeline">
+                    <option value="Immediate (Within 2 weeks)">Immediate (Within 2 weeks)</option>
+                    <option value="1 – 3 Months" selected>1 – 3 Months</option>
+                    <option value="3 – 6 Months">3 – 6 Months</option>
+                    <option value="Exploratory / Planning">Exploratory / Planning</option>
+                  </select>
+                </div>
+
+                <div class="col-12">
+                  <label for="projectDetails" class="form-label fw-medium">Project Goals &amp; Scope *</label>
+                  <textarea class="form-control" id="projectDetails" rows="4"
+                            placeholder="Share your current stack, key challenges, or target compliance/AI milestones..." required></textarea>
+                  <div class="invalid-feedback">Please describe your project goals or inquiry details.</div>
+                </div>
+
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="agreePolicy" required />
+                    <label class="form-check-label small text-muted" for="agreePolicy">
+                      I agree to be contacted by FutureTech Solutions regarding this consultation request. *
+                    </label>
+                    <div class="invalid-feedback">You must agree before submitting your inquiry.</div>
+                  </div>
+                </div>
+
+                <div class="col-12 pt-2">
+                  <button type="submit" class="btn btn-ft-primary w-100 py-3">
+                    Submit Consultation Request <i class="bi bi-send ms-2"></i>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="site-footer mt-auto py-4">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-md-6 text-center text-md-start">
+          <a class="text-decoration-none text-white fw-bold d-inline-flex align-items-center gap-2" href="index.html">
+            <span>FutureTech <span class="text-info">Solutions</span></span>
+          </a>
+          <p class="small text-light opacity-50 mb-0 mt-1">
+            Enterprise Cloud, Cybersecurity &amp; Applied AI Consulting.
+          </p>
+        </div>
+        <div class="col-md-6">
+          <ul class="list-unstyled d-flex flex-wrap justify-content-center justify-content-md-end gap-3 mb-1 small">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="about.html" class="footer-link">About Us</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+          <p class="small text-light opacity-50 text-center text-md-end mb-0">
+            &copy; 2026 FutureTech Solutions. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom Interactive Controller -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | FutureTech Solutions</title>
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- ========================================================================
+       NAVIGATION BAR
+       ======================================================================== -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="url(#ft_grad)"/>
+          <path d="M12 13H28M12 20H23M12 27H18" stroke="white" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="27" cy="26" r="3.5" fill="#0f172a" stroke="white" stroke-width="2"/>
+          <defs>
+            <linearGradient id="ft_grad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#06B6D4"/>
+              <stop offset="1" stop-color="#3B82F6"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span>FutureTech <span class="text-info">Solutions</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+              aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="services.html">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="btn btn-ft-primary btn-sm px-3 py-2" href="contact.html">
+              Book Consultation
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========================================================================
+       SERVICES PAGE (Interactive Category Filter + Detail Modal)
+       ======================================================================== -->
+  <main class="page-content flex-grow-1 py-5">
+    <div class="container py-3">
+      <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end mb-4 gap-3">
+        <div>
+          <span class="text-uppercase text-info fw-bold small">What We Deliver</span>
+          <h1 class="display-6 fw-bold mb-1">IT Consulting Services</h1>
+          <p id="serviceCountBadge" class="text-muted small mb-0" aria-live="polite">Showing 6 of 6 services</p>
+        </div>
+
+        <!-- Responsive Brand-Themed Category Filter Controls -->
+        <div class="d-flex flex-wrap gap-2" role="group" aria-label="Filter Services">
+          <button type="button" class="btn btn-ft-filter active filter-btn" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="btn btn-ft-filter filter-btn" data-filter="cloud" aria-pressed="false">Cloud &amp; DevOps</button>
+          <button type="button" class="btn btn-ft-filter filter-btn" data-filter="security" aria-pressed="false">Cybersecurity</button>
+          <button type="button" class="btn btn-ft-filter filter-btn" data-filter="ai" aria-pressed="false">Data &amp; AI</button>
+        </div>
+      </div>
+
+      <!-- Service Cards Grid -->
+      <div class="row g-4" id="servicesGrid">
+        <!-- Service 1 -->
+        <div class="col-md-6 col-lg-4 service-item" data-category="cloud">
+          <div class="feature-card p-4 h-100 d-flex flex-column">
+            <div class="icon-box mb-3"><i class="bi bi-clouds"></i></div>
+            <h5 class="fw-bold">Cloud Migration &amp; FinOps</h5>
+            <p class="text-muted small flex-grow-1">
+              End-to-end AWS, Azure, and GCP migration paired with automated cost optimization to cut wasted cloud spend.
+            </p>
+            <button class="btn btn-sm btn-outline-info fw-semibold align-self-start service-detail-btn"
+                    data-title="Cloud Migration & FinOps"
+                    data-desc="Includes workload readiness assessment, Terraform IaC templates, zero-downtime database replication, and monthly FinOps governance dashboards.">
+              View Deliverables <i class="bi bi-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="col-md-6 col-lg-4 service-item" data-category="security">
+          <div class="feature-card p-4 h-100 d-flex flex-column">
+            <div class="icon-box mb-3"><i class="bi bi-shield-shaded"></i></div>
+            <h5 class="fw-bold">Cybersecurity &amp; Compliance</h5>
+            <p class="text-muted small flex-grow-1">
+              Penetration testing, IAM hardening, and compliance readiness for SOC 2 Type II, ISO 27001, and GDPR.
+            </p>
+            <button class="btn btn-sm btn-outline-info fw-semibold align-self-start service-detail-btn"
+                    data-title="Cybersecurity & Compliance"
+                    data-desc="Full vulnerability scanning, SIEM/SOAR deployment, employee phishing simulations, and audit-ready policy frameworks.">
+              View Deliverables <i class="bi bi-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="col-md-6 col-lg-4 service-item" data-category="ai">
+          <div class="feature-card p-4 h-100 d-flex flex-column">
+            <div class="icon-box mb-3"><i class="bi bi-cpu-fill"></i></div>
+            <h5 class="fw-bold">Enterprise AI &amp; Automation</h5>
+            <p class="text-muted small flex-grow-1">
+              Private RAG knowledge assistants, intelligent document processing, and automated customer support agents.
+            </p>
+            <button class="btn btn-sm btn-outline-info fw-semibold align-self-start service-detail-btn"
+                    data-title="Enterprise AI & Automation"
+                    data-desc="Custom vector database pipelines, secure model hosting with data privacy guardrails, and ROI benchmarking.">
+              View Deliverables <i class="bi bi-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="col-md-6 col-lg-4 service-item" data-category="cloud">
+          <div class="feature-card p-4 h-100 d-flex flex-column">
+            <div class="icon-box mb-3"><i class="bi bi-infinity"></i></div>
+            <h5 class="fw-bold">DevOps &amp; CI/CD Engineering</h5>
+            <p class="text-muted small flex-grow-1">
+              Automated build, test, and deployment pipelines with GitHub Actions, Docker, and Kubernetes clusters.
+            </p>
+            <button class="btn btn-sm btn-outline-info fw-semibold align-self-start service-detail-btn"
+                    data-title="DevOps & CI/CD Engineering"
+                    data-desc="Reduces deployment lead time from weeks to minutes with automated rollback, Prometheus monitoring, and Grafana observability.">
+              View Deliverables <i class="bi bi-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="col-md-6 col-lg-4 service-item" data-category="ai">
+          <div class="feature-card p-4 h-100 d-flex flex-column">
+            <div class="icon-box mb-3"><i class="bi bi-bar-chart-line"></i></div>
+            <h5 class="fw-bold">Modern Data Warehousing</h5>
+            <p class="text-muted small flex-grow-1">
+              Unified ETL pipelines and executive BI dashboards built on Snowflake, BigQuery, and dbt.
+            </p>
+            <button class="btn btn-sm btn-outline-info fw-semibold align-self-start service-detail-btn"
+                    data-title="Modern Data Warehousing"
+                    data-desc="Centralizes siloed CRM, ERP, and product telemetry into a single source of truth with real-time KPI alerts.">
+              View Deliverables <i class="bi bi-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="col-md-6 col-lg-4 service-item" data-category="security">
+          <div class="feature-card p-4 h-100 d-flex flex-column">
+            <div class="icon-box mb-3"><i class="bi bi-person-badge"></i></div>
+            <h5 class="fw-bold">Fractional CTO Advisory</h5>
+            <p class="text-muted small flex-grow-1">
+              Executive technology roadmapping, vendor due diligence, and engineering team scaling for growing startups.
+            </p>
+            <button class="btn btn-sm btn-outline-info fw-semibold align-self-start service-detail-btn"
+                    data-title="Fractional CTO Advisory"
+                    data-desc="Provides weekly executive architecture reviews, hiring panel leadership, board-ready tech budgets, and M&A technical due diligence.">
+              View Deliverables <i class="bi bi-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ========================================================================
+       SERVICE DELIVERABLES MODAL
+       ======================================================================== -->
+  <div class="modal fade" id="serviceModal" tabindex="-1" aria-labelledby="serviceModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg rounded-4">
+        <div class="modal-header border-bottom-0 pb-0">
+          <div>
+            <span class="badge bg-info bg-opacity-10 text-info fw-semibold mb-2">Service Deliverables</span>
+            <h5 class="modal-title fw-bold" id="serviceModalLabel">Service Title</h5>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body pt-3">
+          <p id="serviceModalBody" class="text-muted mb-0"></p>
+        </div>
+        <div class="modal-footer border-top-0 pt-2">
+          <button type="button" class="btn btn-outline-secondary rounded-3" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-ft-primary" id="modalInquireBtn">
+            Request Consultation <i class="bi bi-arrow-right ms-1"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="site-footer mt-auto py-4">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-md-6 text-center text-md-start">
+          <a class="text-decoration-none text-white fw-bold d-inline-flex align-items-center gap-2" href="index.html">
+            <span>FutureTech <span class="text-info">Solutions</span></span>
+          </a>
+          <p class="small text-light opacity-50 mb-0 mt-1">
+            Enterprise Cloud, Cybersecurity &amp; Applied AI Consulting.
+          </p>
+        </div>
+        <div class="col-md-6">
+          <ul class="list-unstyled d-flex flex-wrap justify-content-center justify-content-md-end gap-3 mb-1 small">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="about.html" class="footer-link">About Us</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+          <p class="small text-light opacity-50 text-center text-md-end mb-0">
+            &copy; 2026 FutureTech Solutions. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom Interactive Controller -->
+  <script src="script.js"></script>
+</body>
+</html>

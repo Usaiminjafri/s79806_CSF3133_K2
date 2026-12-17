@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | FutureTech Solutions</title>
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- ========================================================================
+       NAVIGATION BAR
+       ======================================================================== -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="url(#ft_grad)"/>
+          <path d="M12 13H28M12 20H23M12 27H18" stroke="white" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="27" cy="26" r="3.5" fill="#0f172a" stroke="white" stroke-width="2"/>
+          <defs>
+            <linearGradient id="ft_grad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#06B6D4"/>
+              <stop offset="1" stop-color="#3B82F6"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span>FutureTech <span class="text-info">Solutions</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+              aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="about.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="services.html">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="btn btn-ft-primary btn-sm px-3 py-2" href="contact.html">
+              Book Consultation
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========================================================================
+       ABOUT PAGE (Company Story, Mission, Vision & Consulting Methodology)
+       ======================================================================== -->
+  <main class="page-content flex-grow-1 py-5">
+    <div class="container py-3">
+      <div class="row align-items-center g-5 mb-5">
+        <div class="col-lg-6">
+          <span class="text-uppercase text-info fw-bold small">About FutureTech Solutions</span>
+          <h1 class="display-6 fw-bold mt-1 mb-3">Built by Engineers, Driven by Client Impact</h1>
+          <p class="text-muted">
+            Founded in 2021, <strong>FutureTech Solutions</strong> started with a clear objective: make enterprise-grade IT architecture accessible, transparent, and agile for fast-growing organizations.
+          </p>
+          <p class="text-muted">
+            Unlike traditional consultancies that deliver static slide decks, our principals embed directly alongside your engineering teams to architect, deploy, and transfer full operational ownership.
+          </p>
+
+          <!-- Mission & Vision Summary Cards -->
+          <div class="row g-3 mt-2">
+            <div class="col-sm-6">
+              <div class="p-3 bg-white rounded-3 border h-100">
+                <h6 class="fw-bold text-ft-primary mb-1"><i class="bi bi-bullseye text-info me-2"></i>Our Mission</h6>
+                <small class="text-muted">To accelerate sustainable business growth through secure, scalable, and human-centered technology.</small>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="p-3 bg-white rounded-3 border h-100">
+                <h6 class="fw-bold text-ft-primary mb-1"><i class="bi bi-eye text-info me-2"></i>Our Vision</h6>
+                <small class="text-muted">To be the most trusted technical transformation partner for emerging digital enterprises worldwide.</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Bootstrap Accordion for Methodology -->
+        <div class="col-lg-6">
+          <div class="bg-white p-4 rounded-4 border shadow-sm">
+            <h5 class="fw-bold mb-3">Our Consulting Methodology</h5>
+            <div class="accordion" id="methodologyAccordion">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#stepOne">
+                    1. Rapid Architecture Discovery &amp; Audit
+                  </button>
+                </h2>
+                <div id="stepOne" class="accordion-collapse collapse show" data-bs-parent="#methodologyAccordion">
+                  <div class="accordion-body text-muted small">
+                    We evaluate your current infrastructure, security posture, and cloud spend within 10 business days to identify immediate quick wins.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#stepTwo">
+                    2. Agile Blueprint &amp; Prototype Delivery
+                  </button>
+                </h2>
+                <div id="stepTwo" class="accordion-collapse collapse" data-bs-parent="#methodologyAccordion">
+                  <div class="accordion-body text-muted small">
+                    Bi-weekly sprints ensure continuous visibility, working staging environments, and zero surprises before production cutover.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#stepThree">
+                    3. Team Enablement &amp; 24/7 Support
+                  </button>
+                </h2>
+                <div id="stepThree" class="accordion-collapse collapse" data-bs-parent="#methodologyAccordion">
+                  <div class="accordion-body text-muted small">
+                    Comprehensive documentation, hands-on workshops, and optional managed SRE support keep your systems resilient long-term.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Principles -->
+      <div class="row g-4 mb-5">
+        <div class="col-md-4">
+          <div class="feature-card p-4 h-100">
+            <div class="icon-box mb-3"><i class="bi bi-diagram-3"></i></div>
+            <h5 class="fw-bold">Vendor-Neutral Design</h5>
+            <p class="text-muted small mb-0">
+              Recommendations grounded in workload economics and reliability rather than vendor lock-in.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card p-4 h-100">
+            <div class="icon-box mb-3"><i class="bi bi-code-square"></i></div>
+            <h5 class="fw-bold">Infrastructure as Code</h5>
+            <p class="text-muted small mb-0">
+              Every environment we deliver is reproducible, version-controlled, and peer-reviewed from day one.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card p-4 h-100">
+            <div class="icon-box mb-3"><i class="bi bi-people"></i></div>
+            <h5 class="fw-bold">Knowledge Transfer</h5>
+            <p class="text-muted small mb-0">
+              Runbooks, architecture decision records, and pair-engineering sessions empower your internal staff.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Next Step Callout -->
+      <div class="contact-sla-card p-4 p-md-5 rounded-4 text-white d-flex flex-column flex-lg-row justify-content-between align-items-lg-center gap-4">
+        <div>
+          <h4 class="fw-bold mb-1">Ready to modernize your technology stack?</h4>
+          <p class="text-light opacity-75 mb-0">
+            Review our specialized practice areas or schedule a discovery session with a Principal Architect.
+          </p>
+        </div>
+        <div class="d-flex flex-wrap gap-3 flex-shrink-0">
+          <a href="services.html" class="btn btn-outline-light px-4 py-2 rounded-3">View Services</a>
+          <a href="contact.html" class="btn btn-ft-primary">Book Consultation <i class="bi bi-arrow-right ms-1"></i></a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="site-footer mt-auto py-4">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-md-6 text-center text-md-start">
+          <a class="text-decoration-none text-white fw-bold d-inline-flex align-items-center gap-2" href="index.html">
+            <span>FutureTech <span class="text-info">Solutions</span></span>
+          </a>
+          <p class="small text-light opacity-50 mb-0 mt-1">
+            Enterprise Cloud, Cybersecurity &amp; Applied AI Consulting.
+          </p>
+        </div>
+        <div class="col-md-6">
+          <ul class="list-unstyled d-flex flex-wrap justify-content-center justify-content-md-end gap-3 mb-1 small">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="about.html" class="footer-link">About Us</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+          <p class="small text-light opacity-50 text-center text-md-end mb-0">
+            &copy; 2026 FutureTech Solutions. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom Interactive Controller -->
+  <script src="script.js"></script>
+</body>
+</html>

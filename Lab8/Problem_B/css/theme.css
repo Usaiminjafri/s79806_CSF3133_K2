@@ -1,0 +1,193 @@
+/* ==========================================================================
+   TechZone Gadget Store - Custom Bootstrap 5 Theme
+   ========================================================================== */
+
+/* 1. CSS Variables & Bootstrap 5 Theme Overrides */
+:root {
+  --brand-primary: #5B21B6;
+  --brand-dark: #2E1065;
+  --brand-accent: #FBBF24;
+  --brand-accent-hover: #F59E0B;
+  --brand-soft-bg: #F5F3FF;
+
+  --bs-primary: #5B21B6;
+  --bs-primary-rgb: 91, 33, 182;
+  --bs-body-font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+  --bs-body-color: #1F2937;
+  --bs-link-color: #5B21B6;
+}
+
+/* 2. Global Typography & Paragraph Spacing */
+body {
+  font-family: var(--bs-body-font-family);
+  color: var(--bs-body-color);
+  background-color: #ffffff;
+}
+
+h1,
+h2,
+h3,
+h4,
+.navbar-brand {
+  font-family: 'Outfit', Arial, sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* 3. Navigation Bar & Active Link Styling */
+.store-navbar {
+  background-color: #4C1D95;
+  box-shadow: 0 2px 12px rgba(46, 16, 101, 0.25);
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-align: center;
+  color: #ffffff;
+}
+
+.store-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.store-navbar .nav-link:hover,
+.store-navbar .nav-link:focus {
+  color: #ffffff;
+}
+
+.store-navbar .nav-link.active {
+  color: var(--brand-accent);
+  font-weight: 700;
+  border-bottom-color: var(--brand-accent);
+}
+
+/* 4. Hero Header Section (background-size: cover & white text) */
+.hero-header {
+  background-image: linear-gradient(135deg, #4C1D95 0%, #3B0764 55%, #2E1065 100%);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #ffffff;
+  padding: 4.5rem 0;
+}
+
+.hero-header h1 {
+  color: #ffffff;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+.hero-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* 5. Branded Buttons & Primary Button Overrides */
+.btn-brand {
+  background-color: var(--brand-accent);
+  border: 1px solid var(--brand-accent);
+  color: #1F2937;
+  font-weight: 700;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+  background-color: var(--brand-accent-hover);
+  border-color: var(--brand-accent-hover);
+  color: #111827;
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  --bs-btn-bg: #5B21B6;
+  --bs-btn-border-color: #5B21B6;
+  --bs-btn-hover-bg: #4C1D95;
+  --bs-btn-hover-border-color: #4C1D95;
+  --bs-btn-active-bg: #3B0764;
+  --bs-btn-active-border-color: #3B0764;
+}
+
+/* 6. Section Headings & Product Cards */
+.section-title {
+  color: #1E1B4B;
+  font-weight: 700;
+}
+
+.section-accent-line {
+  width: 56px;
+  height: 4px;
+  background-color: var(--brand-accent);
+  border-radius: 2px;
+  margin-top: 0.45rem;
+}
+
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid #E5E7EB;
+  overflow: hidden;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 22px rgba(46, 16, 101, 0.14);
+}
+
+.product-thumb {
+  height: 170px;
+  background-size: cover;
+  background-position: center;
+}
+
+.thumb-mouse {
+  background-image: linear-gradient(135deg, #A78BFA 0%, #6D28D9 100%);
+}
+
+.thumb-hub {
+  background-image: linear-gradient(135deg, #F59E0B 0%, #7C3AED 75%, #4C1D95 100%);
+}
+
+.thumb-stand {
+  background-image: linear-gradient(135deg, #93C5FD 0%, #3730A3 75%, #1E1B4B 100%);
+}
+
+.product-price {
+  color: var(--brand-primary);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+/* 7. Contact Section & Form Controls */
+.contact-section {
+  background-color: var(--brand-soft-bg);
+}
+
+.form-control:focus {
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 0 0.2rem rgba(91, 33, 182, 0.2);
+}
+
+/* 8. Footer Styling */
+footer {
+  background-color: var(--brand-dark);
+  color: #E9D5FF;
+  text-align: center;
+  padding: 28px 16px;
+}
+
+footer a {
+  color: var(--brand-accent);
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}

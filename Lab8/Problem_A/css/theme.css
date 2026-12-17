@@ -1,0 +1,248 @@
+/* ==========================================================================
+   Pantai Permai Resort - Custom Bootstrap 5 Theme
+   ========================================================================== */
+
+/* 1. Brand Color Tokens & Bootstrap 5 Variable Overrides */
+:root {
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+  --brand-accent-hover: #E0A12E;
+
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+  --bs-body-color: #22333B;
+  --bs-link-color: #0E7490;
+  --bs-link-hover-color: #0B3C49;
+}
+
+/* 2. Global Typography */
+body {
+  font-family: var(--bs-body-font-family);
+  color: var(--bs-body-color);
+  line-height: 1.65;
+}
+
+h1,
+h2,
+h3,
+.section-heading,
+.hero-title,
+.navbar-brand {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* 3. Navigation Bar */
+.brand-navbar {
+  background-color: var(--brand-dark);
+  box-shadow: 0 2px 12px rgba(11, 60, 73, 0.25);
+}
+
+.brand-navbar .navbar-brand {
+  font-size: 1.35rem;
+  letter-spacing: 0.2px;
+  color: #ffffff;
+}
+
+.brand-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.brand-navbar .nav-link:hover,
+.brand-navbar .nav-link:focus {
+  color: #ffffff;
+}
+
+.brand-navbar .nav-link.active {
+  color: var(--brand-accent);
+  font-weight: 700;
+}
+
+/* 4. Custom Branded Buttons */
+.btn-brand {
+  background-color: var(--brand-accent);
+  border: 1px solid var(--brand-accent);
+  color: var(--brand-dark);
+  font-weight: 700;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+  background-color: var(--brand-accent-hover);
+  border-color: var(--brand-accent-hover);
+  color: var(--brand-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(11, 60, 73, 0.22);
+}
+
+.btn-primary {
+  --bs-btn-bg: #0E7490;
+  --bs-btn-border-color: #0E7490;
+  --bs-btn-hover-bg: #0B3C49;
+  --bs-btn-hover-border-color: #0B3C49;
+  --bs-btn-active-bg: #0B3C49;
+  --bs-btn-active-border-color: #0B3C49;
+}
+
+/* 5. Hero Carousel */
+.hero-slide {
+  min-height: 460px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem 1.25rem;
+}
+
+.hero-slide-1 {
+  background-image: linear-gradient(155deg, #0E7490 0%, #0B5569 52%, #0B3C49 100%);
+}
+
+.hero-slide-2 {
+  background-image: linear-gradient(155deg, #0B3C49 0%, #0E7490 55%, #168AAD 100%);
+}
+
+.hero-slide-3 {
+  background-image: linear-gradient(155deg, #093542 0%, #0E7490 60%, #1F6F78 100%);
+}
+
+.hero-title,
+.hero-subtitle {
+  color: #ffffff;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+/* 6. Section Headings & Sand Background */
+.section-heading {
+  color: var(--brand-dark);
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+}
+
+.section-subheading {
+  color: var(--brand-dark);
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.heading-underline {
+  width: 64px;
+  height: 4px;
+  background-color: var(--brand-accent);
+  border-radius: 2px;
+}
+
+.bg-sand {
+  background-color: var(--brand-sand);
+}
+
+/* 7. Room Cards */
+.room-card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(11, 60, 73, 0.14);
+}
+
+.room-thumb {
+  height: 190px;
+  background-size: cover;
+  background-position: center;
+}
+
+.room-garden {
+  background-image: linear-gradient(160deg, #74C6D4 0%, #0E7490 58%, #0B3C49 100%);
+}
+
+.room-deluxe {
+  background-image: linear-gradient(160deg, #F2B544 0%, #1E829A 62%, #0B3C49 100%);
+}
+
+.room-chalet {
+  background-image: linear-gradient(160deg, #B5E2EA 0%, #0E7490 58%, #082F3A 100%);
+}
+
+.badge-resort {
+  background-color: #264653;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.badge-popular {
+  background-color: var(--brand-accent);
+  color: var(--brand-dark);
+  font-weight: 700;
+}
+
+.room-price {
+  color: var(--brand-dark);
+  font-size: 1.05rem;
+}
+
+/* 8. FAQ Accordion & Booking Form */
+.accordion-button:not(.collapsed) {
+  background-color: #E6F4F7;
+  color: var(--brand-dark);
+  font-weight: 600;
+}
+
+.accordion-button:focus {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 0.2rem rgba(14, 116, 144, 0.2);
+}
+
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 0.2rem rgba(14, 116, 144, 0.2);
+}
+
+.form-check-input:checked {
+  background-color: var(--brand);
+  border-color: var(--brand);
+}
+
+/* 9. Footer */
+.brand-footer {
+  background-color: var(--brand-dark);
+  color: #E2EEF1;
+}
+
+.footer-heading {
+  color: var(--brand-accent);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.footer-link {
+  color: #E2EEF1;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: var(--brand-accent);
+}
+
+.footer-divider {
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+.footer-copy {
+  color: rgba(226, 238, 241, 0.82);
+}
